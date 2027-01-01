@@ -43,7 +43,7 @@
     }
 
     .navbar-logo {
-      height: 1.9rem;
+      height: 2.05rem;
       width: auto;
       margin-right: 10px;
       display: block;
@@ -51,7 +51,7 @@
     }
 
     .brand-title {
-      font-size: clamp(1.2rem, 1.55vw, 1.65rem);
+      font-size: clamp(1.35rem, 2.05vw, 2.05rem);
       line-height: 1.05;
       color: #000000;
       font-weight: 900;
@@ -76,6 +76,12 @@
     .btn-top-acc:focus {
       background-color: var(--academic-navy-hover);
       color: #ffffff;
+    }
+
+    @media (min-width: 992px) {
+      .nav-actions-right {
+        margin-right: -1.5rem;
+      }
     }
 
     @media (max-width: 575.98px) {
@@ -417,7 +423,7 @@
         LUAPOL QUA<span class="d-none d-md-inline ms-2">– CREA TU PROPIA ACADEMIA</span>
       </span>
     </a>
-    <div class="d-flex flex-column flex-sm-row align-items-stretch align-items-sm-center gap-2 flex-shrink-0">
+    <div class="d-flex flex-column flex-sm-row align-items-stretch align-items-sm-center gap-2 flex-shrink-0 ms-lg-4 nav-actions-right">
       <a href="https://app.luapol.com/registro/preparadores" class="btn btn-top-acc text-center">
         <i class="bi bi-person-plus-fill me-1"></i> REGISTRO PREPARADORES
       </a>
@@ -545,7 +551,6 @@
 <section class="py-5" style="background-color: var(--academic-gray-bg);">
   <div class="container">
     <h2 class="section-head">NUESTRAS TARIFAS</h2>
-    <p class="text-center text-muted mb-4 fs-6">Elige el nivel que mejor encaja con tu forma de preparar opositores:</p>
     <div class="cards-track">
 
       <!-- PLAN FREE -->
