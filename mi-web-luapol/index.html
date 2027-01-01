@@ -191,6 +191,80 @@
       line-height: 1;
     }
 
+    .plan-specs {
+      background-color: var(--academic-gray-bg);
+      border: 1px solid var(--academic-border);
+      border-radius: 0.3rem;
+      padding: 0.75rem 0.9rem;
+      margin-bottom: 1.15rem;
+      text-align: left;
+      font-size: 0.84rem;
+    }
+
+    .plan-specs-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.22rem 0;
+      border-bottom: 1px solid #e2e8f0;
+      gap: 8px;
+    }
+
+    .plan-specs-row:last-child {
+      border-bottom: none;
+    }
+
+    .plan-details-toggle {
+      color: var(--academic-navy);
+      font-weight: 800;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 0.35rem 0.5rem;
+      margin-top: 0.25rem;
+      cursor: pointer;
+    }
+
+    .plan-details-toggle:hover,
+    .plan-details-toggle:focus {
+      color: var(--academic-navy-hover);
+      text-decoration: underline;
+    }
+
+    .plan-details-list {
+      list-style: none;
+      padding: 0.75rem 0 0.25rem 0;
+      margin: 0.65rem 0 0 0;
+      border-top: 1px dashed #cbd5e1;
+      text-align: left;
+    }
+
+    .plan-details-list li {
+      margin-bottom: 0.5rem;
+      font-size: 0.83rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+      line-height: 1.38;
+      color: #334155;
+    }
+
+    .plan-details-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .plan-details-list li i {
+      font-size: 0.95rem;
+      line-height: 1.25;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
     .list-checks {
       list-style: none;
       padding: 0;
@@ -396,7 +470,7 @@
         <div class="box-before-after box-after">
           <h4 class="text-success fw-black"><i class="bi bi-check-circle-fill me-2"></i>CON LUAPOL QUA</h4>
           <ul class="list-checks">
-            <li><i class="bi bi-check-lg text-success"></i> Creación y carga ágil de preguntas, con generación manual o automática de test y planes de estudio </li>
+            <li><i class="bi bi-check-lg text-success"></i> Creación y carga ágil de preguntas, con generación manual o automática de test y planes de estudio</li>
             <li><i class="bi bi-check-lg text-success"></i> Automatización total de exámenes y corrección inmediata</li>
             <li><i class="bi bi-check-lg text-success"></i> Biblioteca centralizada para subir tus materiales de apoyo</li>
             <li><i class="bi bi-check-lg text-success"></i> Estadísticas claras del rendimiento individual y grupal</li>
@@ -475,105 +549,260 @@
   </div>
 </section>
 
+<!-- NUESTRAS TARIFAS -->
 <section class="py-5" style="background-color: var(--academic-gray-bg);">
   <div class="container">
     <h2 class="section-head">NUESTRAS TARIFAS</h2>
-    <p class="text-center text-muted mb-4 fs-6">Ofrecemos una estructura de planes adaptada a cada necesidad:</p>
+    <p class="text-center text-muted mb-4 fs-6">Ofrecemos una estructura de planes adaptada a cada necesidad (facturación mensual):</p>
     <div class="cards-track">
+
+      <!-- PLAN FREE -->
       <div class="cards-col">
         <div class="card-offer d-flex flex-column h-100">
           <div class="card-offer-header">
-            <i class="bi bi-tag me-1"></i> PLAN FREE
+            <i class="bi bi-tag me-1"></i> FREE
           </div>
           <div class="card-offer-body text-center d-flex flex-column justify-content-between h-100">
             <div>
+              <p class="text-muted small mb-3">Para empezar a evaluar y crear contenido básico.</p>
               <div class="coupon-box">
                 <span class="text-uppercase fw-black text-dark small">Precio</span>
-                <div class="coupon-price">0€</div>
-                <span class="badge text-white fw-black mt-1 text-wrap" style="background-color: var(--academic-navy);">1 PROFESOR • 1 CURSO • 15 ALUMNOS</span>
+                <div class="coupon-price">Gratis</div>
+                <span class="badge text-white fw-black mt-1 text-wrap" style="background-color: var(--academic-navy);">SIN LÍMITE TEMPORAL</span>
               </div>
-              <ul class="list-checks text-start">
-                <li><i class="bi bi-check-circle-fill"></i> Pensado para pruebas o docentes puntuales.</li>
-                <li><i class="bi bi-check-circle-fill"></i> Sin límite temporal.</li>
+
+              <div class="plan-specs">
+                <div class="plan-specs-row"><span>Cursos activos</span><strong>1</strong></div>
+                <div class="plan-specs-row"><span>Banco de preguntas</span><strong>500</strong></div>
+                <div class="plan-specs-row"><span>Licencias de alumnos</span><strong>15</strong></div>
+                <div class="plan-specs-row"><span>Administradores</span><strong>1</strong></div>
+                <div class="plan-specs-row"><span>Subdominio propio</span><strong class="text-danger"><i class="bi bi-x-lg"></i></strong></div>
+              </div>
+
+              <ul class="list-checks text-start mb-2">
+                <li><i class="bi bi-check-circle-fill"></i> Gestión de academia y cursos (bloques, temarios, recursos y tests).</li>
+                <li><i class="bi bi-check-circle-fill"></i> Creación e importación de preguntas con corrección automática.</li>
+                <li><i class="bi bi-check-circle-fill"></i> Resultados por test, repaso adaptativo y estadísticas globales.</li>
               </ul>
+
+              <a class="plan-details-toggle" data-bs-toggle="collapse" href="#detalleFree" role="button" aria-expanded="false" aria-controls="detalleFree">
+                Ver todas las características <i class="bi bi-chevron-down"></i>
+              </a>
+              <div class="collapse" id="detalleFree">
+                <ul class="plan-details-list">
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Gestión de academia y cursos:</strong> crea tu academia y organiza bloques, temarios, recursos y tests.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Gestión de alumnos:</strong> añade alumnos y controla su actividad básica.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Creación de preguntas:</strong> crea preguntas manualmente para que los alumnos las realicen online.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Importación (preguntas y tests):</strong> sube contenido a partir de plantillas y utilízalo en la plataforma.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Corrección automática:</strong> LuaPol corrige los tests y calcula automáticamente el resultado.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Resultados por test:</strong> consulta nota, aciertos, fallos, preguntas falladas e intentos de cada alumno.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Repaso personalizado adaptativo:</strong> LuaPol analiza el historial de errores y decide qué reforzar.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Material de estudio:</strong> organiza documentos, vídeos, enlaces y recursos por temas.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Análisis global del curso:</strong> consulta actividad, rendimiento, notas, aprobados y evolución del conjunto.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Detección de dificultades comunes:</strong> identifica temas con problemas significativos en el curso.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Estadísticas por test:</strong> consulta el rendimiento detallado dentro de cada test.</span></li>
+                  <li><i class="bi bi-x-lg text-danger"></i> <span class="text-muted">Modo Reto (generación automática)</span></li>
+                  <li><i class="bi bi-x-lg text-danger"></i> <span class="text-muted">Simulacros periódicos</span></li>
+                  <li><i class="bi bi-x-lg text-danger"></i> <span class="text-muted">Seguimiento completo del alumno</span></li>
+                  <li><i class="bi bi-x-lg text-danger"></i> <span class="text-muted">Evolución temporal del alumno</span></li>
+                  <li><i class="bi bi-x-lg text-danger"></i> <span class="text-muted">Puntos débiles del alumno</span></li>
+                  <li><i class="bi bi-x-lg text-danger"></i> <span class="text-muted">Espacio personalizado (subdominio)</span></li>
+                </ul>
+              </div>
             </div>
             <a href="https://app.luapol.com/register/preparadores" class="btn-action-primary w-100 mt-3 px-2">
-              PROBAR GRATIS
+              <i class="bi bi-gem me-1"></i> Seleccionar Free
             </a>
           </div>
         </div>
       </div>
+
+      <!-- PLAN PREPARADOR -->
       <div class="cards-col">
         <div class="card-offer d-flex flex-column h-100">
           <div class="card-offer-header">
-            <i class="bi bi-tag-fill me-1"></i> PRO INDIVIDUAL
+            <i class="bi bi-tag-fill me-1"></i> PREPARADOR
           </div>
           <div class="card-offer-body text-center d-flex flex-column justify-content-between h-100">
             <div>
+              <p class="text-muted small mb-3">Para preparadores y academias que buscan automatización y análisis avanzado.</p>
               <div class="coupon-box">
-                <span class="text-uppercase fw-black text-dark small">Desde</span>
-                <div class="coupon-price" style="font-size: 2.1rem;">150€<span class="fs-6 fw-bold text-muted"> / año</span></div>
-                <span class="badge text-white fw-black mt-1 text-wrap" style="background-color: var(--academic-navy);">HASTA 60 ALUMNOS • CURSOS ILIMITADOS</span>
+                <span class="text-uppercase fw-black text-dark small">Facturación mensual (sin IVA)</span>
+                <div class="coupon-price" style="font-size: 2.1rem;">20,00€<span class="fs-6 fw-bold text-muted"> / mes</span></div>
+                <span class="badge text-white fw-black mt-1 text-wrap" style="background-color: var(--academic-navy);">PREGUNTAS ILIMITADAS • 30 ALUMNOS</span>
               </div>
-              <ul class="list-checks text-start">
-                <li><i class="bi bi-check-circle-fill"></i> Ideal para profesores autónomos.</li>
-                <li><i class="bi bi-check-circle-fill"></i> 150 €/año (lanzamiento, después 200 €/año) o 20 €/mes.</li>
-                <li><i class="bi bi-check-circle-fill"></i> Soporte técnico especializado.</li>
+
+              <div class="plan-specs">
+                <div class="plan-specs-row"><span>Cursos activos</span><strong>1</strong></div>
+                <div class="plan-specs-row"><span>Banco de preguntas</span><strong>Ilimitadas</strong></div>
+                <div class="plan-specs-row"><span>Licencias de alumnos</span><strong>30</strong></div>
+                <div class="plan-specs-row"><span>Administradores</span><strong>1</strong></div>
+                <div class="plan-specs-row"><span>Subdominio propio</span><strong class="text-danger"><i class="bi bi-x-lg"></i></strong></div>
+              </div>
+
+              <ul class="list-checks text-start mb-2">
+                <li><i class="bi bi-check-circle-fill"></i> Banco de preguntas ilimitado y preguntas con imágenes.</li>
+                <li><i class="bi bi-check-circle-fill"></i> Modo Reto, simulacros automáticos y repaso adaptativo.</li>
+                <li><i class="bi bi-check-circle-fill"></i> Seguimiento completo, evolución temporal y puntos débiles por alumno.</li>
               </ul>
+
+              <a class="plan-details-toggle" data-bs-toggle="collapse" href="#detallePreparador" role="button" aria-expanded="false" aria-controls="detallePreparador">
+                Ver todas las características <i class="bi bi-chevron-down"></i>
+              </a>
+              <div class="collapse" id="detallePreparador">
+                <ul class="plan-details-list">
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Gestión de academia y cursos:</strong> crea tu academia y organiza bloques, temarios, recursos y tests.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Gestión de alumnos:</strong> añade alumnos y controla su actividad básica.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Creación de preguntas:</strong> crea preguntas manualmente para que los alumnos las realicen online.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Importación (preguntas y tests):</strong> sube contenido a partir de plantillas y utilízalo en la plataforma.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Corrección automática:</strong> LuaPol corrige los tests y calcula automáticamente el resultado.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Resultados por test:</strong> consulta nota, aciertos, fallos, preguntas falladas e intentos de cada alumno.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Repaso personalizado adaptativo:</strong> LuaPol analiza el historial de errores y decide qué reforzar.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Material de estudio:</strong> organiza documentos, vídeos, enlaces y recursos por temas.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Análisis global del curso:</strong> consulta actividad, rendimiento, notas, aprobados y evolución del conjunto.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Detección de dificultades comunes:</strong> identifica temas con problemas significativos en el curso.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Estadísticas por test:</strong> consulta el rendimiento detallado dentro de cada test.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Preguntas con imágenes:</strong> enriquece tus tests incorporando imágenes y contenido visual a las preguntas.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Modo Reto:</strong> generación automática de tests y plan de estudio por bloques para el alumno.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Simulacros automáticos:</strong> genera nuevos simulacros periódicamente de forma automática.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Seguimiento completo del alumno:</strong> consulta conjuntamente toda la actividad, tests, intentos y rendimiento.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Evolución temporal del alumno:</strong> comprueba si el alumno mejora, empeora o se estanca con el tiempo.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Puntos débiles del alumno:</strong> detecta automáticamente temas y conceptos con más dificultad por alumno.</span></li>
+                  <li><i class="bi bi-x-lg text-danger"></i> <span class="text-muted">Espacio personalizado (subdominio)</span></li>
+                </ul>
+              </div>
             </div>
             <a href="https://app.luapol.com/register/preparadores" class="btn-action-primary w-100 mt-3 px-2">
-              ME INTERESA
+              Seleccionar Preparador
             </a>
           </div>
         </div>
       </div>
+
+      <!-- PLAN PREPARADOR PLUS -->
       <div class="cards-col">
         <div class="card-offer d-flex flex-column h-100">
           <div class="card-offer-header">
-            <i class="bi bi-award-fill me-1"></i> ACADEMIA PRO
+            <i class="bi bi-award-fill me-1"></i> PREPARADOR PLUS
           </div>
           <div class="card-offer-body text-center d-flex flex-column justify-content-between h-100">
             <div>
+              <p class="text-muted small mb-3">Para preparadores y academias que buscan automatización y análisis avanzado.</p>
               <div class="coupon-box">
-                <span class="text-uppercase fw-black text-dark small">Desde</span>
-                <div class="coupon-price" style="font-size: 2.1rem;">990€<span class="fs-6 fw-bold text-muted"> / año</span></div>
-                <span class="badge text-white fw-black mt-1 text-wrap" style="background-color: var(--academic-navy);">HASTA 3 PROFESORES • 150 ALUMNOS</span>
+                <span class="text-uppercase fw-black text-dark small">Facturación mensual (sin IVA)</span>
+                <div class="coupon-price" style="font-size: 2.1rem;">50,00€<span class="fs-6 fw-bold text-muted"> / mes</span></div>
+                <span class="badge text-white fw-black mt-1 text-wrap" style="background-color: var(--academic-navy);">3 CURSOS • 100 ALUMNOS</span>
               </div>
-              <ul class="list-checks text-start">
-                <li><i class="bi bi-check-circle-fill"></i> Para academias pequeñas y medianas.</li>
-                <li><i class="bi bi-check-circle-fill"></i> 990 €/año (82,50 €/mes) o 99 €/mes.</li>
-                <li><i class="bi bi-check-circle-fill"></i> Cursos ilimitados.</li>
+
+              <div class="plan-specs">
+                <div class="plan-specs-row"><span>Cursos activos</span><strong>3</strong></div>
+                <div class="plan-specs-row"><span>Banco de preguntas</span><strong>Ilimitadas</strong></div>
+                <div class="plan-specs-row"><span>Licencias de alumnos</span><strong>100</strong></div>
+                <div class="plan-specs-row"><span>Administradores</span><strong>1</strong></div>
+                <div class="plan-specs-row"><span>Subdominio propio</span><strong class="text-danger"><i class="bi bi-x-lg"></i></strong></div>
+              </div>
+
+              <ul class="list-checks text-start mb-2">
+                <li><i class="bi bi-check-circle-fill"></i> Hasta 3 cursos activos y 100 alumnos con banco ilimitado.</li>
+                <li><i class="bi bi-check-circle-fill"></i> Modo Reto, simulacros automáticos y preguntas con imágenes.</li>
+                <li><i class="bi bi-check-circle-fill"></i> Seguimiento completo, evolución temporal y detección de puntos débiles.</li>
               </ul>
+
+              <a class="plan-details-toggle" data-bs-toggle="collapse" href="#detallePlus" role="button" aria-expanded="false" aria-controls="detallePlus">
+                Ver todas las características <i class="bi bi-chevron-down"></i>
+              </a>
+              <div class="collapse" id="detallePlus">
+                <ul class="plan-details-list">
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Gestión de academia y cursos:</strong> crea tu academia y organiza bloques, temarios, recursos y tests.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Gestión de alumnos:</strong> añade alumnos y controla su actividad básica.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Creación de preguntas:</strong> crea preguntas manualmente para que los alumnos las realicen online.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Importación (preguntas y tests):</strong> sube contenido a partir de plantillas y utilízalo en la plataforma.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Corrección automática:</strong> LuaPol corrige los tests y calcula automáticamente el resultado.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Resultados por test:</strong> consulta nota, aciertos, fallos, preguntas falladas e intentos de cada alumno.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Repaso personalizado adaptativo:</strong> LuaPol analiza el historial de errores y decide qué reforzar.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Material de estudio:</strong> organiza documentos, vídeos, enlaces y recursos por temas.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Análisis global del curso:</strong> consulta actividad, rendimiento, notas, aprobados y evolución del conjunto.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Detección de dificultades comunes:</strong> identifica temas con problemas significativos en el curso.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Estadísticas por test:</strong> consulta el rendimiento detallado dentro de cada test.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Preguntas con imágenes:</strong> enriquece tus tests incorporando imágenes y contenido visual a las preguntas.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Modo Reto:</strong> generación automática de tests y plan de estudio por bloques para el alumno.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Simulacros automáticos:</strong> genera nuevos simulacros periódicamente de forma automática.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Seguimiento completo del alumno:</strong> consulta conjuntamente toda la actividad, tests, intentos y rendimiento.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Evolución temporal del alumno:</strong> comprueba si el alumno mejora, empeora o se estanca con el tiempo.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Puntos débiles del alumno:</strong> detecta automáticamente temas y conceptos con más dificultad por alumno.</span></li>
+                  <li><i class="bi bi-x-lg text-danger"></i> <span class="text-muted">Espacio personalizado (subdominio)</span></li>
+                </ul>
+              </div>
             </div>
             <a href="https://app.luapol.com/register/preparadores" class="btn-action-primary w-100 mt-3 px-2">
-              ME INTERESA
+              <i class="bi bi-gem me-1"></i> Seleccionar Preparador Plus
             </a>
           </div>
         </div>
       </div>
+
+      <!-- PLAN ACADEMIA -->
       <div class="cards-col">
         <div class="card-offer d-flex flex-column h-100">
           <div class="card-offer-header">
-            <i class="bi bi-gem me-1"></i> ENTERPRISE
+            <i class="bi bi-gem me-1"></i> ACADEMIA
           </div>
           <div class="card-offer-body text-center d-flex flex-column justify-content-between h-100">
             <div>
+              <p class="text-muted small mb-3">Para preparadores y academias que buscan automatización y análisis avanzado.</p>
               <div class="coupon-box">
-                <span class="text-uppercase fw-black text-dark small">Tramos desde</span>
-                <div class="coupon-price" style="font-size: 1.9rem;">1.800€<span class="fs-6 fw-bold text-muted"> / año</span></div>
-                <span class="badge text-white fw-black mt-1 text-wrap" style="background-color: var(--academic-navy);">PROFESORES Y ALUMNOS ILIMITADOS</span>
+                <span class="text-uppercase fw-black text-dark small">Facturación mensual (sin IVA)</span>
+                <div class="coupon-price" style="font-size: 2.1rem;">100,00€<span class="fs-6 fw-bold text-muted"> / mes</span></div>
+                <span class="badge text-white fw-black mt-1 text-wrap" style="background-color: var(--academic-navy);">250 ALUMNOS • 3 ADMINISTRADORES</span>
               </div>
-              <ul class="list-checks text-start">
-                <li><i class="bi bi-check-circle-fill"></i> Grandes centros o preparación de oposiciones.</li>
-                <li><i class="bi bi-check-circle-fill"></i> Tarifa mensual personalizada.</li>
+
+              <div class="plan-specs">
+                <div class="plan-specs-row"><span>Cursos activos</span><strong>999</strong></div>
+                <div class="plan-specs-row"><span>Banco de preguntas</span><strong>Ilimitadas</strong></div>
+                <div class="plan-specs-row"><span>Licencias de alumnos</span><strong>250</strong></div>
+                <div class="plan-specs-row"><span>Administradores</span><strong>3</strong></div>
+                <div class="plan-specs-row"><span>Subdominio propio</span><strong class="text-success"><i class="bi bi-check-lg"></i></strong></div>
+              </div>
+
+              <ul class="list-checks text-start mb-2">
+                <li><i class="bi bi-check-circle-fill"></i> Hasta 999 cursos activos, 250 alumnos y 3 administradores.</li>
+                <li><i class="bi bi-check-circle-fill"></i> Subdominio propio (tuacademia.luapol.com) y preguntas con imágenes.</li>
+                <li><i class="bi bi-check-circle-fill"></i> Modo Reto, simulacros automáticos y analítica completa por alumno.</li>
               </ul>
+
+              <a class="plan-details-toggle" data-bs-toggle="collapse" href="#detalleAcademia" role="button" aria-expanded="false" aria-controls="detalleAcademia">
+                Ver todas las características <i class="bi bi-chevron-down"></i>
+              </a>
+              <div class="collapse" id="detalleAcademia">
+                <ul class="plan-details-list">
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Gestión de academia y cursos:</strong> crea tu academia y organiza bloques, temarios, recursos y tests.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Gestión de alumnos:</strong> añade alumnos y controla su actividad básica.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Creación de preguntas:</strong> crea preguntas manualmente para que los alumnos las realicen online.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Importación (preguntas y tests):</strong> sube contenido a partir de plantillas y utilízalo en la plataforma.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Corrección automática:</strong> LuaPol corrige los tests y calcula automáticamente el resultado.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Resultados por test:</strong> consulta nota, aciertos, fallos, preguntas falladas e intentos de cada alumno.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Repaso personalizado adaptativo:</strong> LuaPol analiza el historial de errores y decide qué reforzar.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Material de estudio:</strong> organiza documentos, vídeos, enlaces y recursos por temas.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Análisis global del curso:</strong> consulta actividad, rendimiento, notas, aprobados y evolución del conjunto.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Detección de dificultades comunes:</strong> identifica temas con problemas significativos en el curso.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Estadísticas por test:</strong> consulta el rendimiento detallado dentro de cada test.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Preguntas con imágenes:</strong> enriquece tus tests incorporando imágenes y contenido visual a las preguntas.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Modo Reto:</strong> generación automática de tests y plan de estudio por bloques para el alumno.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Simulacros automáticos:</strong> genera nuevos simulacros periódicamente de forma automática.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Seguimiento completo del alumno:</strong> consulta conjuntamente toda la actividad, tests, intentos y rendimiento.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Evolución temporal del alumno:</strong> comprueba si el alumno mejora, empeora o se estanca con el tiempo.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Puntos débiles del alumno:</strong> detecta automáticamente temas y conceptos con más dificultad por alumno.</span></li>
+                  <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Espacio personalizado (subdominio):</strong> tu academia con subdominio propio (ej. tuacademia.luapol.com).</span></li>
+                </ul>
+              </div>
             </div>
             <a href="https://app.luapol.com/register/preparadores" class="btn-action-primary w-100 mt-3 px-2">
-              CONTACTAR
+              <i class="bi bi-gem me-1"></i> Seleccionar Academia
             </a>
           </div>
         </div>
       </div>
+
     </div>
     <div class="text-center text-muted d-lg-none mt-2 small">
       <i class="bi bi-arrow-left-right me-1"></i> Desliza horizontalmente para ver todos los planes
@@ -581,145 +810,4 @@
   </div>
 </section>
 
-<section class="py-5" id="demo">
-  <div class="container text-center">
-    <h2 class="section-head">DEMOSTRACIÓN</h2>
-    <div class="row justify-content-center mb-5">
-      <div class="col-lg-9">
-        <div class="ratio ratio-16x9 rounded border shadow-sm">
-          <iframe src="https://www.youtube.com/embed/ypcjAmbndus" title="Demo Luapol" allowfullscreen></iframe>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="py-5" style="background-color: var(--academic-gray-bg);">
-  <div class="container" style="max-width: 800px;">
-    <h2 class="section-head">PREGUNTAS FRECUENTES</h2>
-    <div class="accordion" id="faqAccordion">
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
-            ¿Puedo importar mis preguntas actuales?
-          </button>
-        </h2>
-        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
-          <div class="accordion-body">
-            Sí, disponemos de plantillas simples para importar tus baterías de preguntas masivamente o añadirlas de forma individual.
-          </div>
-        </div>
-      </div>
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
-            ¿Cómo se realiza el cobro a los alumnos?
-          </button>
-        </h2>
-        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-          <div class="accordion-body">
-            Mantienes independencia total. Sigues cobrando a tus alumnos con tu método habitual; nosotros solo te facturamos el uso de la plataforma.
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="py-5" style="background-color: #ffffff;">
-  <div class="container" style="max-width: 650px;">
-    <h2 class="section-head">¿QUIERES MÁS INFORMACIÓN?</h2>
-    <p class="text-center text-muted mb-4 fs-6">
-      Déjanos tu correo electrónico y nos pondremos en contacto contigo para resolver tus dudas.
-    </p>
-    <form id="contactForm" action="https://formspree.io/f/xzdvyklr" method="POST" class="card p-4 shadow-sm border" style="border-radius: 0.5rem;">
-      <div class="mb-3">
-        <label for="userEmail" class="form-label fw-bold">Tu Email de contacto <span class="text-danger">*</span></label>
-        <div class="input-group">
-          <span class="input-group-text bg-light"><i class="bi bi-envelope-fill text-muted"></i></span>
-          <input type="email" class="form-control" id="userEmail" name="email" placeholder="ejemplo@correo.com" required>
-        </div>
-      </div>
-      <div class="mb-3">
-        <label for="userName" class="form-label fw-bold">Nombre o Academia (Opcional)</label>
-        <input type="text" class="form-control" id="userName" name="nombre" placeholder="Tu nombre o el de tu academia">
-      </div>
-      <div class="mb-3">
-        <label for="userMessage" class="form-label fw-bold">¿Tienes alguna duda en particular? (Opcional)</label>
-        <textarea class="form-control" id="userMessage" name="mensaje" rows="3" placeholder="Escribe aquí tu consulta..."></textarea>
-      </div>
-      <button type="submit" id="submitBtn" class="btn-action-primary w-100 text-center mt-2">
-        <i class="bi bi-send-fill me-1"></i> SOLICITAR INFORMACIÓN
-      </button>
-      <div id="formStatus" class="mt-3 text-center fw-bold d-none"></div>
-    </form>
-  </div>
-</section>
-
-<script>
-  const form = document.getElementById("contactForm");
-  const status = document.getElementById("formStatus");
-  const btn = document.getElementById("submitBtn");
-
-  form.addEventListener("submit", async function(event) {
-    event.preventDefault();
-    btn.disabled = true;
-    btn.innerHTML = "Enviando...";
-
-    try {
-      const data = new FormData(event.target);
-      const response = await fetch(event.target.action, {
-        method: form.method,
-        body: data,
-        headers: { "Accept": "application/json" }
-      });
-
-      if (response.ok) {
-        status.classList.remove("d-none", "text-danger");
-        status.classList.add("text-success");
-        status.innerHTML = "¡Muchas gracias! Hemos recibido tu mensaje correctamente.";
-        form.reset();
-        btn.innerHTML = "<i class='bi bi-check-lg'></i> ¡ENVIADO CON ÉXITO!";
-      } else {
-        throw new Error("Error en el envío");
-      }
-    } catch (error) {
-      status.classList.remove("d-none", "text-success");
-      status.classList.add("text-danger");
-      status.innerHTML = "Hubo un problema al enviar. Por favor, inténtalo de nuevo.";
-      btn.disabled = false;
-      btn.innerHTML = "<i class='bi bi-send-fill me-1'></i> SOLICITAR INFORMACIÓN";
-    }
-  });
-</script>
-
-<footer>
-  <div class="container">
-    <div class="row align-items-center">
-      <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
-        <a href="terminos.html">Aviso Legal, Privacidad y Cookies</a>
-        <span class="mx-2">|</span>
-        <span>Contacto: info@luapol.com</span>
-      </div>
-      <div class="col-md-6 text-center text-md-end">
-        <a href="https://www.instagram.com/luapol_cnp" target="_blank" rel="noopener noreferrer" class="me-3">
-          <i class="bi bi-instagram me-1"></i> Instagram
-        </a>
-        <span>© <span id="currentYear">2027</span> LUAPOL</span>
-      </div>
-    </div>
-  </div>
-</footer>
-
-<script>
-  const yearEl = document.getElementById("currentYear");
-  if (yearEl) {
-    yearEl.textContent = new Date().getFullYear();
-  }
-</script>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-</body>
-</html>
-
-
+<section class="py
