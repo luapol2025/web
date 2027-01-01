@@ -5,20 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Luapol – Plataforma para Oposiciones</title>
 
+  <!-- Bootstrap 5.3 CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-  
+
   <style>
     :root {
-      --academic-navy: #0B2545;
-      --academic-navy-hover: #1D4E89;
-      --academic-gold: #C5A059;
-      --academic-gold-light: #FBF7EE;
-      --academic-green: #15803D;
-      --academic-dark: #1E293B;
-      --academic-gray-bg: #F8FAFC;
-      --academic-border: #E2E8F0;
-      --faq-bg-closed: #EEF2F6;
+      --academic-navy: #0B2545;       /* Azul marino profundo universitario */
+      --academic-navy-hover: #133863; /* Azul marino al pasar el cursor */
+      --academic-gold: #C5A059;       /* Dorado / Oro antiguo institucional */
+      --academic-gold-light: #FBF7EE; /* Fondo dorado muy tenue */
+      --academic-green: #15803D;      /* Verde esmeralda */
+      --academic-dark: #1E293B;       /* Texto oscuro legible */
+      --academic-gray-bg: #F8FAFC;    /* Fondo claro de estudio */
+      --academic-border: #E2E8F0;     /* Bordes sutiles */
+      --faq-bg-closed: #EEF2F6;       /* Color de fondo para las FAQs no seleccionadas */
     }
 
     html, body {
@@ -28,9 +30,9 @@
       padding: 0;
     }
 
-    body { 
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; 
-      color: var(--academic-dark); 
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      color: var(--academic-dark);
       background-color: #ffffff;
     }
 
@@ -38,15 +40,16 @@
       font-weight: 900;
     }
 
-    .navbar { 
+    /* NAVBAR */
+    .navbar {
       background: #ffffff;
       border-bottom: 3px solid var(--academic-navy);
       padding: 0.8rem 0;
     }
-    
+
     .navbar-logo {
       height: 1.8rem;
-      width: auto;   
+      width: auto;
       margin-right: 8px;
       vertical-align: sub;
     }
@@ -68,27 +71,18 @@
       text-transform: uppercase;
       font-size: 0.85rem;
       white-space: nowrap;
-      border: 1px solid var(--academic-navy);
-      transition: background-color 0.2s ease, border-color 0.2s ease;
     }
 
     .btn-top-acc:hover,
     .btn-top-acc:focus {
       background-color: var(--academic-navy-hover);
-      border-color: var(--academic-navy-hover);
       color: #ffffff;
     }
 
-    .btn-hero-acc {
-      padding: 0.9rem 2rem;
-      font-size: 1rem;
-      border-radius: 0.3rem;
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.35);
-    }
-
-    .hero { 
+    /* HERO */
+    .hero {
       padding: 5rem 0 5.5rem 0;
-      background-color: var(--academic-navy); 
+      background-color: var(--academic-navy);
       background-image: linear-gradient(rgba(11, 37, 69, 0.55), rgba(11, 37, 69, 0.55)), url('img/fondo.png');
       background-size: cover;
       background-position: center;
@@ -110,8 +104,8 @@
       border: 1px solid var(--academic-gold);
     }
 
-    .hero h1 { 
-      font-size: clamp(2.2rem, 4.5vw, 3.4rem); 
+    .hero h1 {
+      font-size: clamp(2.2rem, 4.5vw, 3.4rem);
       font-weight: 900;
       line-height: 1.15;
       margin-bottom: 1.2rem;
@@ -123,13 +117,14 @@
     .hero-text {
       font-size: 1.25rem;
       font-weight: 600;
-      max-width: 820px;
+      max-width: 800px;
       margin: 0 auto 2.5rem auto;
       color: #ffffff;
       text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
       line-height: 1.5;
     }
 
+    /* BOTÓN PRINCIPAL */
     .btn-action-primary {
       background-color: var(--academic-navy);
       color: #ffffff;
@@ -146,12 +141,14 @@
       box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
     }
 
-    .btn-action-primary:hover {
-      background-color: var(--academic-gold);
-      color: var(--academic-navy);
-      transform: translateY(-2px);
+    .btn-action-primary:hover,
+    .btn-action-primary:focus {
+      background-color: var(--academic-navy-hover);
+      color: #ffffff;
+      border-color: var(--academic-gold);
     }
 
+    /* SECCIONES Y CABECERAS */
     .section-head {
       font-weight: 900;
       text-transform: uppercase;
@@ -162,9 +159,10 @@
       color: var(--academic-navy);
     }
 
+    /* TARJETAS TIPO OFERTA */
     .card-offer {
       background: #ffffff;
-      border: 2px solid var(--academic-navy); 
+      border: 2px solid var(--academic-navy);
       border-radius: 0.4rem;
       overflow: hidden;
       height: 100%;
@@ -224,6 +222,7 @@
       font-weight: bold;
     }
 
+    /* PUNTOS DE DOLOR (ANTES / AHORA) */
     .box-before-after {
       border-radius: 0.4rem;
       padding: 1.5rem;
@@ -240,6 +239,7 @@
       border: 2px solid var(--academic-green);
     }
 
+    /* ACCORDION FAQ */
     .accordion-item {
       border: 1px solid #CBD5E1;
       border-radius: 0.3rem !important;
@@ -264,6 +264,7 @@
       color: var(--academic-dark);
     }
 
+    /* FOOTER ACADÉMICO */
     footer {
       background-color: var(--academic-navy);
       color: #ffffff;
@@ -282,6 +283,7 @@
       text-decoration: underline;
     }
 
+    /* CARRUSEL FLUIDO EN MÓVIL Y GRID FIJO EN PC */
     .cards-track {
       display: flex;
       gap: 1rem;
@@ -342,7 +344,7 @@
         LUAPOL<span class="d-none d-md-inline ms-2">– CREA TU PROPIA ACADEMIA</span>
       </span>
     </a>
-    
+
     <div class="d-flex align-items-center gap-2">
       <a href="https://app.luapol.com/registro/preparadores" class="btn btn-top-acc">
         <i class="bi bi-person-plus-fill me-1"></i> REGISTRO PREPARADORES
@@ -354,51 +356,50 @@
   </div>
 </nav>
 
+<!-- HERO -->
 <section class="hero text-center">
   <div class="container">
     <span class="hero-badge"><i class="bi bi-mortarboard-fill me-1"></i> Plataforma para Preparadores</span>
-    <h1>CREA Y LANZA TU ACADEMIA<br>DE OPOSICIONES SIN FRICCIONES</h1>
-    
+    <h1>LANZA Y GESTIONA TU PROPIA ACADEMIA<br>DE OPOSICIONES EN MINUTOS</h1>
+
     <p class="hero-text">
-      Diseñada para preparadores que quieren crear test, bloques y simulacros en minutos, mantener el control de su contenido y operar con total independencia sin comisiones.
+      Ahorra tiempo en la creación de exámenes tipo test, organiza tus materiales de estudio y realiza un seguimiento preciso de tus alumnos en una sola plataforma.
     </p>
 
     <div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
-      <a href="https://app.luapol.com/registro/preparadores" class="btn btn-top-acc btn-hero-acc">
-        <i class="bi bi-person-plus-fill me-1"></i> REGISTRO PREPARADORES
-      </a>
-      <a href="https://app.luapol.com/login/" class="btn btn-top-acc btn-hero-acc">
-        <i class="bi bi-person-fill me-1"></i> ACCESO PREPARADORES
+      <a href="https://app.luapol.com/registro/preparadores" class="btn-action-primary">
+        PROBAR VERSIÓN GRATUITA (HASTA 15 ALUMNOS SIN LÍMITE TEMPORAL)
       </a>
     </div>
   </div>
 </section>
 
+<!-- ANTES VS AHORA -->
 <section class="py-5" style="background-color: var(--academic-gray-bg);">
   <div class="container">
-    <h2 class="section-head">POR QUÉ PREPARADORES ELIGEN LUAPOL</h2>
+    <h2 class="section-head">OPTIMIZA LA GESTIÓN DE TU ACADEMIA</h2>
     <div class="row g-4 justify-content-center">
-      
+
       <div class="col-md-5">
         <div class="box-before-after box-before">
-          <h4 class="text-danger fw-black mb-3"><i class="bi bi-x-circle-fill me-2"></i>SIN LUAPOL</h4>
+          <h4 class="text-danger fw-black mb-3"><i class="bi bi-x-circle-fill me-2"></i>GESTIÓN TRADICIONAL</h4>
           <ul class="list-checks">
-            <li><i class="bi bi-x-lg text-danger"></i> Horas perdidas montando test y reformateando preguntas a mano.</li>
-            <li><i class="bi bi-x-lg text-danger"></i> Herramientas rígidas o complejas que frenan la creación diaria.</li>
-            <li><i class="bi bi-x-lg text-danger"></i> Dependencia de terceros o comisiones por cada alumno.</li>
-            <li><i class="bi bi-x-lg text-danger"></i> Temario y test sin protección frente a copias o filtraciones.</li>
+            <li><i class="bi bi-x-lg text-danger"></i> Corrección manual de exámenes y pérdida de tiempo.</li>
+            <li><i class="bi bi-x-lg text-danger"></i> Materiales dispersos en correos o grupos de mensajería.</li>
+            <li><i class="bi bi-x-lg text-danger"></i> Dificultad para medir el progreso real de los estudiantes.</li>
+            <li><i class="bi bi-x-lg text-danger"></i> Riesgo de filtración y copia sin control de tus test.</li>
           </ul>
         </div>
       </div>
 
       <div class="col-md-5">
         <div class="box-before-after box-after">
-          <h4 class="text-success fw-black mb-3"><i class="bi bi-check-circle-fill me-2"></i>LO QUE NOS DIFERENCIA</h4>
+          <h4 class="text-success fw-black mb-3"><i class="bi bi-check-circle-fill me-2"></i>CON LUAPOL</h4>
           <ul class="list-checks">
-            <li><i class="bi bi-check-lg text-success"></i> Creación ultrarrápida de test, simulacros y planes desde plantillas.</li>
-            <li><i class="bi bi-check-lg text-success"></i> Flujo pensado para el ritmo real de un preparador de oposiciones.</li>
-            <li><i class="bi bi-check-lg text-success"></i> Cobro directo a tus alumnos y libertad total de tarifas, sin comisiones.</li>
-            <li><i class="bi bi-check-lg text-success"></i> Lectura protegida y seguimiento claro de fallos y avances.</li>
+            <li><i class="bi bi-check-lg text-success"></i> Automatización total de exámenes y corrección inmediata.</li>
+            <li><i class="bi bi-check-lg text-success"></i> Biblioteca centralizada para subir tus materiales de apoyo.</li>
+            <li><i class="bi bi-check-lg text-success"></i> Estadísticas claras del rendimiento individual y grupal.</li>
+            <li><i class="bi bi-check-lg text-success"></i> Visualización segura de contenido para proteger tu propiedad intelectual.</li>
           </ul>
         </div>
       </div>
@@ -407,27 +408,30 @@
   </div>
 </section>
 
+<!-- HERRAMIENTAS INCLUIDAS -->
 <section class="py-5">
   <div class="container">
     <h2 class="section-head">HERRAMIENTAS INCLUIDAS</h2>
-    
+
     <div class="cards-track">
-      
+
+      <!-- HERRAMIENTA 1 -->
       <div class="cards-col">
         <div class="card-offer d-flex flex-column h-100">
           <div class="card-offer-header">
-            <i class="bi bi-file-earmark-check me-1"></i> CREACIÓN ÁGIL DE TEST
+            <i class="bi bi-file-earmark-check me-1"></i> GESTIÓN DE TEST
           </div>
           <div class="card-offer-body">
             <ul class="list-checks mb-0">
-              <li><i class="bi bi-check2"></i> Carga baterías enteras en segundos mediante plantillas simples.</li>
-              <li><i class="bi bi-check2"></i> Edita temas, preguntas y simulacros sin complicarte.</li>
-              <li><i class="bi bi-check2"></i> Reutiliza y adapta tu banco de preguntas cuando cambie el temario.</li>
+              <li><i class="bi bi-check2"></i> Importa de forma masiva tus preguntas desde plantillas.</li>
+              <li><i class="bi bi-check2"></i> Crea y modifica tus test, planes de estudio y simulacros.</li>
+              <li><i class="bi bi-check2"></i> Modifica y personaliza fácilmente los temas y preguntas.</li>
             </ul>
           </div>
         </div>
       </div>
 
+      <!-- HERRAMIENTA 2 -->
       <div class="cards-col">
         <div class="card-offer d-flex flex-column h-100">
           <div class="card-offer-header">
@@ -443,6 +447,7 @@
         </div>
       </div>
 
+      <!-- HERRAMIENTA 3 -->
       <div class="cards-col">
         <div class="card-offer d-flex flex-column h-100">
           <div class="card-offer-header">
@@ -458,6 +463,7 @@
         </div>
       </div>
 
+      <!-- HERRAMIENTA 4 -->
       <div class="cards-col">
         <div class="card-offer d-flex flex-column h-100">
           <div class="card-offer-header">
@@ -482,13 +488,15 @@
   </div>
 </section>
 
+<!-- NUESTRAS TARIFAS -->
 <section class="py-5" style="background-color: var(--academic-gray-bg);">
   <div class="container">
     <h2 class="section-head">NUESTRAS TARIFAS</h2>
     <p class="text-center text-muted mb-4 fs-6">Ofrecemos una estructura de planes adaptada a cada necesidad:</p>
-    
+
     <div class="cards-track">
-      
+
+      <!-- PLAN FREE -->
       <div class="cards-col">
         <div class="card-offer d-flex flex-column h-100">
           <div class="card-offer-header">
@@ -513,6 +521,7 @@
         </div>
       </div>
 
+      <!-- PLAN PRO INDIVIDUAL -->
       <div class="cards-col">
         <div class="card-offer d-flex flex-column h-100">
           <div class="card-offer-header">
@@ -538,6 +547,7 @@
         </div>
       </div>
 
+      <!-- PLAN ACADEMIA PRO -->
       <div class="cards-col">
         <div class="card-offer d-flex flex-column h-100">
           <div class="card-offer-header">
@@ -563,6 +573,7 @@
         </div>
       </div>
 
+      <!-- PLAN ACADEMIA ENTERPRISE -->
       <div class="cards-col">
         <div class="card-offer d-flex flex-column h-100">
           <div class="card-offer-header">
@@ -596,10 +607,11 @@
   </div>
 </section>
 
+<!-- DEMO -->
 <section class="py-5" id="demo">
   <div class="container text-center">
     <h2 class="section-head">DEMOSTRACIÓN</h2>
-    
+
     <div class="row justify-content-center mb-5">
       <div class="col-lg-9">
         <div class="ratio ratio-16x9 rounded border shadow-sm">
@@ -609,11 +621,12 @@
     </div>
   </div>
 </section>
-  
+
+<!-- PREGUNTAS FRECUENTES -->
 <section class="py-5" style="background-color: var(--academic-gray-bg);">
   <div class="container" style="max-width: 800px;">
     <h2 class="section-head">PREGUNTAS FRECUENTES</h2>
-    
+
     <div class="accordion" id="faqAccordion">
       <div class="accordion-item">
         <h2 class="accordion-header">
@@ -645,6 +658,7 @@
   </div>
 </section>
 
+<!-- FORMULARIO CONTACTO -->
 <section class="py-5" style="background-color: #ffffff;">
   <div class="container" style="max-width: 650px;">
     <h2 class="section-head">¿QUIERES MÁS INFORMACIÓN?</h2>
@@ -680,6 +694,7 @@
   </div>
 </section>
 
+<!-- SCRIPT FORMULARIO -->
 <script>
   const form = document.getElementById("contactForm");
   const status = document.getElementById("formStatus");
@@ -717,6 +732,7 @@
   });
 </script>
 
+<!-- FOOTER -->
 <footer>
   <div class="container">
     <div class="row align-items-center">
@@ -742,6 +758,7 @@
   }
 </script>
 
+<!-- Bootstrap JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
