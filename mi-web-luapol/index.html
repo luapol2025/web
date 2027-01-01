@@ -43,27 +43,21 @@
     }
 
     .navbar-logo {
-      height: 2.05rem;
+      height: 1.9rem;
       width: auto;
       margin-right: 10px;
       display: block;
+      flex-shrink: 0;
     }
 
     .brand-title {
-      font-size: clamp(1.45rem, 2.2vw, 2.05rem);
-      line-height: 1;
+      font-size: clamp(1.2rem, 1.55vw, 1.65rem);
+      line-height: 1.05;
       color: #000000;
-      font-weight: 800;
+      font-weight: 900;
       letter-spacing: -0.02em;
       display: inline-flex;
       align-items: center;
-    }
-
-    .brand-title .brand-sub {
-      font-size: clamp(0.95rem, 1.25vw, 1.15rem);
-      font-weight: 700;
-      margin-left: 0.5rem;
-      line-height: 1.1;
     }
 
     .btn-top-acc {
@@ -417,10 +411,10 @@
 
 <nav class="navbar sticky-top">
   <div class="container d-flex flex-column flex-lg-row align-items-stretch align-items-lg-center justify-content-between gap-2">
-    <a class="navbar-brand d-flex align-items-center justify-content-lg-center flex-lg-grow-1 text-decoration-none m-0" href="https://www.luapol.com/">
+    <a class="navbar-brand d-flex align-items-center justify-content-start text-decoration-none m-0" href="https://www.luapol.com/">
       <img src="img/shield-alt-solid.png" alt="Luapol" class="navbar-logo">
       <span class="brand-title text-uppercase">
-        LUAPOL QUA<span class="brand-sub d-none d-md-inline">– CREA TU PROPIA ACADEMIA</span>
+        LUAPOL QUA<span class="d-none d-md-inline ms-2">– CREA TU PROPIA ACADEMIA</span>
       </span>
     </a>
     <div class="d-flex flex-column flex-sm-row align-items-stretch align-items-sm-center gap-2 flex-shrink-0">
