@@ -21,7 +21,7 @@
 
     html, body {
       width: 100%;
-      overflow-x: hidden;
+      overflow-x: clip;
       margin: 0;
       padding: 0;
     }
@@ -155,7 +155,7 @@
       background: #ffffff;
       border: 2px solid var(--academic-navy);
       border-radius: 0.4rem;
-      overflow: hidden;
+      overflow: visible;
       height: 100%;
       box-shadow: 0 4px 12px rgba(11, 37, 69, 0.05);
     }
@@ -169,6 +169,8 @@
       font-size: 1.05rem;
       text-transform: uppercase;
       border-bottom: 2px solid var(--academic-gold);
+      border-top-left-radius: calc(0.4rem - 2px);
+      border-top-right-radius: calc(0.4rem - 2px);
     }
 
     .card-offer-body {
@@ -225,15 +227,27 @@
       align-items: center;
       justify-content: center;
       gap: 5px;
-      padding: 0.35rem 0.5rem;
-      margin-top: 0.25rem;
+      padding: 0.45rem 0.75rem;
+      margin-top: 0.5rem;
       cursor: pointer;
+      background-color: var(--academic-gray-bg);
+      border: 1px solid var(--academic-border);
+      border-radius: 0.25rem;
+      width: 100%;
     }
 
     .plan-details-toggle:hover,
     .plan-details-toggle:focus {
+      background-color: #e2e8f0;
       color: var(--academic-navy-hover);
-      text-decoration: underline;
+    }
+
+    .plan-details-toggle i {
+      transition: transform 0.2s ease;
+    }
+
+    .plan-details-toggle[aria-expanded="true"] i {
+      transform: rotate(180deg);
     }
 
     .plan-details-list {
@@ -368,6 +382,7 @@
 
     .cards-track {
       display: flex;
+      align-items: flex-start;
       gap: 1rem;
       overflow-x: auto;
       scroll-snap-type: x mandatory;
@@ -400,6 +415,7 @@
 
     @media (min-width: 992px) {
       .cards-track {
+        align-items: stretch;
         overflow-x: visible;
         scroll-snap-type: none;
         padding: 0;
@@ -553,7 +569,7 @@
 <section class="py-5" style="background-color: var(--academic-gray-bg);">
   <div class="container">
     <h2 class="section-head">NUESTRAS TARIFAS</h2>
-    <p class="text-center text-muted mb-4 fs-6">Ofrecemos una estructura de planes adaptada a cada necesidad (facturación mensual):</p>
+    <p class="text-center text-muted mb-4 fs-6">Conoce las modalidades y capacidades de cada plan (referencia mensual):</p>
     <div class="cards-track">
 
       <!-- PLAN FREE -->
@@ -566,7 +582,7 @@
             <div>
               <p class="text-muted small mb-3">Para empezar a evaluar y crear contenido básico.</p>
               <div class="coupon-box">
-                <span class="text-uppercase fw-black text-dark small">Precio</span>
+                <span class="text-uppercase fw-black text-dark small">Modalidad</span>
                 <div class="coupon-price">Gratis</div>
                 <span class="badge text-white fw-black mt-1 text-wrap" style="background-color: var(--academic-navy);">SIN LÍMITE TEMPORAL</span>
               </div>
@@ -585,9 +601,9 @@
                 <li><i class="bi bi-check-circle-fill"></i> Resultados por test, repaso adaptativo y estadísticas globales.</li>
               </ul>
 
-              <a class="plan-details-toggle" data-bs-toggle="collapse" href="#detalleFree" role="button" aria-expanded="false" aria-controls="detalleFree">
-                Ver todas las características <i class="bi bi-chevron-down"></i>
-              </a>
+              <button type="button" class="plan-details-toggle" data-bs-toggle="collapse" data-bs-target="#detalleFree" aria-expanded="false" aria-controls="detalleFree">
+                <span class="toggle-label">Ver todas las características</span> <i class="bi bi-chevron-down"></i>
+              </button>
               <div class="collapse" id="detalleFree">
                 <ul class="plan-details-list">
                   <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Gestión de academia y cursos:</strong> crea tu academia y organiza bloques, temarios, recursos y tests.</span></li>
@@ -610,9 +626,6 @@
                 </ul>
               </div>
             </div>
-            <a href="https://app.luapol.com/register/preparadores" class="btn-action-primary w-100 mt-3 px-2">
-              <i class="bi bi-gem me-1"></i> Seleccionar Free
-            </a>
           </div>
         </div>
       </div>
@@ -627,7 +640,7 @@
             <div>
               <p class="text-muted small mb-3">Para preparadores y academias que buscan automatización y análisis avanzado.</p>
               <div class="coupon-box">
-                <span class="text-uppercase fw-black text-dark small">Facturación mensual (sin IVA)</span>
+                <span class="text-uppercase fw-black text-dark small">Referencia mensual (sin IVA)</span>
                 <div class="coupon-price" style="font-size: 2.1rem;">20,00€<span class="fs-6 fw-bold text-muted"> / mes</span></div>
                 <span class="badge text-white fw-black mt-1 text-wrap" style="background-color: var(--academic-navy);">PREGUNTAS ILIMITADAS • 30 ALUMNOS</span>
               </div>
@@ -646,9 +659,9 @@
                 <li><i class="bi bi-check-circle-fill"></i> Seguimiento completo, evolución temporal y puntos débiles por alumno.</li>
               </ul>
 
-              <a class="plan-details-toggle" data-bs-toggle="collapse" href="#detallePreparador" role="button" aria-expanded="false" aria-controls="detallePreparador">
-                Ver todas las características <i class="bi bi-chevron-down"></i>
-              </a>
+              <button type="button" class="plan-details-toggle" data-bs-toggle="collapse" data-bs-target="#detallePreparador" aria-expanded="false" aria-controls="detallePreparador">
+                <span class="toggle-label">Ver todas las características</span> <i class="bi bi-chevron-down"></i>
+              </button>
               <div class="collapse" id="detallePreparador">
                 <ul class="plan-details-list">
                   <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Gestión de academia y cursos:</strong> crea tu academia y organiza bloques, temarios, recursos y tests.</span></li>
@@ -672,9 +685,6 @@
                 </ul>
               </div>
             </div>
-            <a href="https://app.luapol.com/register/preparadores" class="btn-action-primary w-100 mt-3 px-2">
-              Seleccionar Preparador
-            </a>
           </div>
         </div>
       </div>
@@ -689,7 +699,7 @@
             <div>
               <p class="text-muted small mb-3">Para preparadores y academias que buscan automatización y análisis avanzado.</p>
               <div class="coupon-box">
-                <span class="text-uppercase fw-black text-dark small">Facturación mensual (sin IVA)</span>
+                <span class="text-uppercase fw-black text-dark small">Referencia mensual (sin IVA)</span>
                 <div class="coupon-price" style="font-size: 2.1rem;">50,00€<span class="fs-6 fw-bold text-muted"> / mes</span></div>
                 <span class="badge text-white fw-black mt-1 text-wrap" style="background-color: var(--academic-navy);">3 CURSOS • 100 ALUMNOS</span>
               </div>
@@ -708,9 +718,9 @@
                 <li><i class="bi bi-check-circle-fill"></i> Seguimiento completo, evolución temporal y detección de puntos débiles.</li>
               </ul>
 
-              <a class="plan-details-toggle" data-bs-toggle="collapse" href="#detallePlus" role="button" aria-expanded="false" aria-controls="detallePlus">
-                Ver todas las características <i class="bi bi-chevron-down"></i>
-              </a>
+              <button type="button" class="plan-details-toggle" data-bs-toggle="collapse" data-bs-target="#detallePlus" aria-expanded="false" aria-controls="detallePlus">
+                <span class="toggle-label">Ver todas las características</span> <i class="bi bi-chevron-down"></i>
+              </button>
               <div class="collapse" id="detallePlus">
                 <ul class="plan-details-list">
                   <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Gestión de academia y cursos:</strong> crea tu academia y organiza bloques, temarios, recursos y tests.</span></li>
@@ -734,9 +744,6 @@
                 </ul>
               </div>
             </div>
-            <a href="https://app.luapol.com/register/preparadores" class="btn-action-primary w-100 mt-3 px-2">
-              <i class="bi bi-gem me-1"></i> Seleccionar Preparador Plus
-            </a>
           </div>
         </div>
       </div>
@@ -751,7 +758,7 @@
             <div>
               <p class="text-muted small mb-3">Para preparadores y academias que buscan automatización y análisis avanzado.</p>
               <div class="coupon-box">
-                <span class="text-uppercase fw-black text-dark small">Facturación mensual (sin IVA)</span>
+                <span class="text-uppercase fw-black text-dark small">Referencia mensual (sin IVA)</span>
                 <div class="coupon-price" style="font-size: 2.1rem;">100,00€<span class="fs-6 fw-bold text-muted"> / mes</span></div>
                 <span class="badge text-white fw-black mt-1 text-wrap" style="background-color: var(--academic-navy);">250 ALUMNOS • 3 ADMINISTRADORES</span>
               </div>
@@ -770,9 +777,9 @@
                 <li><i class="bi bi-check-circle-fill"></i> Modo Reto, simulacros automáticos y analítica completa por alumno.</li>
               </ul>
 
-              <a class="plan-details-toggle" data-bs-toggle="collapse" href="#detalleAcademia" role="button" aria-expanded="false" aria-controls="detalleAcademia">
-                Ver todas las características <i class="bi bi-chevron-down"></i>
-              </a>
+              <button type="button" class="plan-details-toggle" data-bs-toggle="collapse" data-bs-target="#detalleAcademia" aria-expanded="false" aria-controls="detalleAcademia">
+                <span class="toggle-label">Ver todas las características</span> <i class="bi bi-chevron-down"></i>
+              </button>
               <div class="collapse" id="detalleAcademia">
                 <ul class="plan-details-list">
                   <li><i class="bi bi-check2 text-success fw-bold"></i> <span><strong>Gestión de academia y cursos:</strong> crea tu academia y organiza bloques, temarios, recursos y tests.</span></li>
@@ -796,9 +803,6 @@
                 </ul>
               </div>
             </div>
-            <a href="https://app.luapol.com/register/preparadores" class="btn-action-primary w-100 mt-3 px-2">
-              <i class="bi bi-gem me-1"></i> Seleccionar Academia
-            </a>
           </div>
         </div>
       </div>
@@ -810,4 +814,55 @@
   </div>
 </section>
 
-<section class="py
+<section class="py-5" id="demo">
+  <div class="container text-center">
+    <h2 class="section-head">DEMOSTRACIÓN</h2>
+    <div class="row justify-content-center mb-5">
+      <div class="col-lg-9">
+        <div class="ratio ratio-16x9 rounded border shadow-sm">
+          <iframe src="https://www.youtube.com/embed/ypcjAmbndus" title="Demo Luapol" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5" style="background-color: var(--academic-gray-bg);">
+  <div class="container" style="max-width: 800px;">
+    <h2 class="section-head">PREGUNTAS FRECUENTES</h2>
+    <div class="accordion" id="faqAccordion">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+            ¿Puedo importar mis preguntas actuales?
+          </button>
+        </h2>
+        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Sí, disponemos de plantillas simples para importar tus baterías de preguntas masivamente o añadirlas de forma individual.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+            ¿Cómo se realiza el cobro a los alumnos?
+          </button>
+        </h2>
+        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Mantienes independencia total. Sigues cobrando a tus alumnos con tu método habitual; nosotros solo te facturamos el uso de la plataforma.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5" style="background-color: #ffffff;">
+  <div class="container" style="max-width: 650px;">
+    <h2 class="section-head">¿QUIERES MÁS INFORMACIÓN?</h2>
+    <p class="text-center text-muted mb-4 fs-6">
+      Déjanos tu correo electrónico y nos pondremos en contacto contigo para resolver tus dudas.
+    </p>
+    <form id="contactForm" action="https://formspree.io/f/xzdvyklr" method="POST
