@@ -648,20 +648,21 @@
     <h2 class="section-head">DEMOSTRACIÓN</h2>
     <div class="row justify-content-center mb-5">
       <div class="col-lg-9">
-        <div class="ratio ratio-16x9 rounded border shadow-sm position-relative overflow-hidden" id="demoBox" style="border-color: var(--academic-navy) !important; background-color: #0f172a;">
+        <div class="ratio ratio-16x9 rounded border shadow-sm position-relative overflow-hidden" id="demoBox" style="border-color: var(--academic-navy) !important; background-color: #ffffff;">
 
-          <!-- Imagen limpia con degradado suave solo en la base -->
-          <button type="button" id="playDemoBtn" aria-label="Reproducir demostración de Luapol QUA" class="w-100 h-100 border-0 p-0 d-flex flex-column align-items-center justify-content-center text-white position-relative" style="background: linear-gradient(to top, rgba(15, 23, 42, 0.78) 0%, rgba(15, 23, 42, 0.15) 45%, rgba(15, 23, 42, 0.05) 100%), url('img/fondo.png') center/cover no-repeat; cursor: pointer;">
-            <span class="d-inline-flex align-items-center justify-content-center rounded-circle shadow-lg" style="width: 76px; height: 76px; background-color: var(--academic-navy); border: 3px solid #ffffff;">
-              <i class="bi bi-play-fill fs-1 text-white" style="margin-left: 4px;"></i>
-            </span>
-            <span class="fw-black text-uppercase mt-3 px-3" style="font-size: clamp(1rem, 2vw, 1.4rem); text-shadow: 0 2px 10px rgba(0,0,0,0.9);">
-              VER DEMOSTRACIÓN DE LUAPOL QUA
+          <button type="button" id="playDemoBtn" aria-label="Reproducir demostración de Luapol QUA" class="position-absolute top-0 start-0 w-100 h-100 border-0 p-0" style="cursor: pointer; background: transparent;">
+            <img src="img/fondo.png" alt="Demostración de Luapol QUA" class="w-100 h-100" style="object-fit: cover; object-position: center; display: block;">
+            <span class="position-absolute top-50 start-50 translate-middle d-flex flex-column align-items-center justify-content-center">
+              <span class="d-inline-flex align-items-center justify-content-center rounded-circle shadow-lg" style="width: 76px; height: 76px; background-color: var(--academic-navy); border: 3px solid #ffffff;">
+                <i class="bi bi-play-fill fs-1 text-white" style="margin-left: 4px;"></i>
+              </span>
+              <span class="fw-black text-uppercase mt-3 px-3 py-1 rounded text-white" style="font-size: clamp(0.95rem, 1.8vw, 1.25rem); background-color: rgba(22, 58, 99, 0.85); text-shadow: 0 1px 4px rgba(0,0,0,0.6);">
+                VER DEMOSTRACIÓN DE LUAPOL QUA
+              </span>
             </span>
           </button>
 
-          <!-- El iframe se inserta al pulsar -->
-          <div id="demoIframeWrap" class="w-100 h-100 d-none"></div>
+          <div id="demoIframeWrap" class="position-absolute top-0 start-0 w-100 h-100 d-none"></div>
 
         </div>
       </div>
